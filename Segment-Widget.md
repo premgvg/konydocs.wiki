@@ -29,6 +29,7 @@ When doLayout event is called in a Segment, the platform will add the context pa
 The number of times this event invoked may vary per platform. It is not recommended to write business logic assuming that this function is invoked only once when there is a change in positional or dimensional properties. This event will not trigger when transformations are applied though widget is moved or scaled or rotated from its original location.
 
 ### Example
+```
 //doLayout example
 button1 = createButton("Button1", null, doLayoutButton1);
 button2 = createButton("Button2", null, doLayoutButton2);
@@ -66,6 +67,7 @@ function createButton(text, actionCallback, doLayoutCallback) {
     widgetCount++;
     return button;
 }
+```
 ****Platform Availability****
 
 * iOS
