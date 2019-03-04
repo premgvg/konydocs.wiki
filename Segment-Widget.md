@@ -11,9 +11,9 @@ Data Handling: Retrieve data from various services and display it in your applic
 This event is invoked for every widget when the widget position and dimensions are computed.
 
 ## Syntax
-
+```
 doLayout()
-
+```
 ### Read/Write
 
 Read + Write
