@@ -29,46 +29,43 @@ When doLayout event is called in a Segment, the platform will add the context pa
 The number of times this event invoked may vary per platform. It is not recommended to write business logic assuming that this function is invoked only once when there is a change in positional or dimensional properties. This event will not trigger when transformations are applied though widget is moved or scaled or rotated from its original location.
 
 ### Example
+//doLayout example
+button1 = createButton("Button1", null, doLayoutButton1);
+button2 = createButton("Button2", null, doLayoutButton2);
+button3 = createButton("Button3", null, doLayoutButton3);
 
-`//doLayout example`
-`button1 = createButton("Button1", null, doLayoutButton1);`
-`button2 = createButton("Button2", null, doLayoutButton2);`
-`button3 = createButton("Button3", null, doLayoutButton3);`
+function doLayoutButton1() {
+    kony.print("Calling doLayoutButton1 " + button1.frame["height"]);
+    button2.top = button1.frame["height"];
+}
 
-`function doLayoutButton1()`
-`{`
-	`kony.print("Calling doLayoutButton1 "+button1.frame["height"]);`
-	`button2.top = button1.frame["height"];`
-`}`
+function doLayoutButton2() {
+    kony.print("Calling doLayoutButton2 " + (button2.frame["y"] + button2.frame["height"]));
+    button3.top = button2.frame["y"] + button2.frame["height"];
+}
 
-`function doLayoutButton2()`
-`{`
-	`kony.print("Calling doLayoutButton2 "+(button2.frame["y"] + button2.frame["height"]));`
-	`button3.top = button2.frame["y"] + button2.frame["height"];`
-`}`
+var widgetCount = 1;
 
-`var widgetCount = 1;`
-`function createButton(text, actionCallback, doLayoutCallback)`
-`{`
-	`var button = new kony.ui.Button({`
-	`"id":"button"+widgetCount,`
-	`"isVisible": true,`
-	`"text": text,`
-	`"skin": "skin5",`
-	`"onClick":actionCallback}, `
-	`{"margin": [0, 0, 0, 0],`
-	`"widgetAlignment": constants.WIDGET_ALIGN_CENTER,`
-	`"contentAlignment": constants.CONTENT_ALIGN_MIDDLE_LEFT,`
-	`"containerWeight": 100},`
-	`{});`
-	`if (doLayoutCallback) {`
-		`kony.print("do Layout callback:"+doLayoutCallback);`
-		`button.doLayout = doLayoutCallback;`
-	`}`
-	`widgetCount++;`
-	`return button;`
-`}`
-
+function createButton(text, actionCallback, doLayoutCallback) {
+    var button = new kony.ui.Button({
+        "id": "button" + widgetCount,
+        "isVisible": true,
+        "text": text,
+        "skin": "skin5",
+        "onClick": actionCallback
+    }, {
+        "margin": [0, 0, 0, 0],
+        "widgetAlignment": constants.WIDGET_ALIGN_CENTER,
+        "contentAlignment": constants.CONTENT_ALIGN_MIDDLE_LEFT,
+        "containerWeight": 100
+    }, {});
+    if (doLayoutCallback) {
+        kony.print("do Layout callback:" + doLayoutCallback);
+        button.doLayout = doLayoutCallback;
+    }
+    widgetCount++;
+    return button;
+}
 ****Platform Availability****
 
 * iOS
