@@ -13,5 +13,5 @@ For general information on the Browser widget see the Browser topic in the Kony 
 
 This widget supports drag and drop of text for iOS 11 on iPad.
 
-Note: For a more hands-on approach on the functionality of the Browser Widget, import and preview the Browser Feature app by using Kony Visualizer.
+For a more hands-on approach on the functionality of the Browser Widget, import and preview the Browser Feature app by using Kony Visualizer.
 
