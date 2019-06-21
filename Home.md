@@ -6,3 +6,4 @@ Welcome to the docs library. This is a POC project for the docs library.
 
 **Browser Widget**
 
+**Responsive Web**
