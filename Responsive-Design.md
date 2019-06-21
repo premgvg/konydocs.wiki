@@ -1,7 +1,7 @@
 
 # Overview
 Kony Visualizer SP2 version enhances the existing Responsive design feature. Prior to Kony Visualizer SP2 Responsive Web design was done through code. From Kony Visualizer SP2, you can build Responsive Web desktop applications using Visualizer.
-
+[![](http://img.youtube.com/vi/VslYbpH3ge8/0.jpg)](http://www.youtube.com/watch?v=VslYbpH3ge8 "Responsive Web")
 <video src=https:"//youtu.be/VslYbpH3ge8" width="320" height="200" controls preload></video>
 
 <video src="//youtu.be/VslYbpH3ge8" width="320" height="200" controls preload></video>
