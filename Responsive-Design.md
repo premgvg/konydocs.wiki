@@ -1,18 +1,13 @@
 
 # Overview
 Kony Visualizer SP2 version enhances the existing Responsive design feature. Prior to Kony Visualizer SP2 Responsive Web design was done through code. From Kony Visualizer SP2, you can build Responsive Web desktop applications using Visualizer.
-[![](http://img.youtube.com/vi/VslYbpH3ge8/0.jpg)](http://www.youtube.com/watch?v=VslYbpH3ge8 "Responsive Web")
-<video src=https:"//youtu.be/VslYbpH3ge8" width="320" height="200" controls preload></video>
 
-<video src="//youtu.be/VslYbpH3ge8" width="320" height="200" controls preload></video>
 
-For a more hands-on approach on the Responsive design feature provided by Kony AppPlatform, import and preview the Resort Feature sample app by using Kony Visualizer.
+For a more hands-on approach on the Responsive design feature provided by Kony AppPlatform, import and preview the [Resort Feature sample app](https://marketplace.kony.com/items/resort-feature-app) by using Kony Visualizer.
 
-![Download the app](https://github.com/premgvg/docs/blob/master/konylibrary/visualizer/viz_user_guide/Images/download_button_10_230x35.png)
+**Note**: The Responsive Web design feature is currently available only for the Desktop Web platform.
 
-The Responsive Web design feature is currently available only for the Desktop Web platform.
-
-Important: Ensure to enable Responsive Web in the Desktop Web Properties section here.
+**Important**: Ensure to enable Responsive Web in the Desktop Web Properties section here.
 
 When your app is open in a browser, if the browser window resizes, content which is in a bigger layout does not resize according to the smaller layout automatically. Responsive web enables you to design your desktop web applications to fit various layouts and create a glitch free browsing experience.
 
@@ -70,14 +65,14 @@ To create a Responsive Design application, do the following:
 
 1. On the File menu (the Project menu in Kony Quantum Visualizer), click New Project to open the Start a New Project screen of the New Project wizard.
 1. Select Create Custom App, and then click Choose. Kony Visualizer opens the Project Type screen of the New Project wizard.
-1. In the Project Name text box, enter a name for your project. <br>* A project name should contain fewer than 14 characters.* A project name can be alphanumeric. However, the first character of a project should always be a letter. * Do not use any of the following reserved keywords as a project name: authService, workspace, mfconsole, kpns, middleware, accounts, syncservice, syncconsole, services, admin, middleware, and appdownload.
+1. In the Project Name text box, enter a name for your project. <br>A project name should contain fewer than 14 characters.<br>A project name can be alphanumeric. However, the first character of a project should always be a letter. <br>Do not use any of the following reserved keywords as a project name: authService, workspace, mfconsole, kpns, middleware, accounts, syncservice, syncconsole, services, admin, middleware, and appdownload.
 1. Select Kony Reference Architecture, and then click Create. As this is a new project, in the Project Explorer, you will see Responsive Web / Desktop. <br>
 ![Responsive Design Project Explorer](https://github.com/premgvg/docs/blob/master/konylibrary/visualizer/viz_user_guide/Images/responsive_design_projectexplorer.png)
 
 1. Right-click Form > New Form. This results in creating a new form with a default name assigned to it.
 1. You will have three different breakpoints by default. <br>You can view these breakpoints in the Properties pane. <br>![Responsive Design Project Explorer](https://github.com/premgvg/docs/blob/master/konylibrary/visualizer/viz_user_guide/Images/responsive_design_bp_properties.png)
 
-1. To add a new breakpoint, click Add New. A new row appears. ![Responsive Design Add New Breakpoint](https://github.com/premgvg/docs/blob/master/konylibrary/visualizer/viz_user_guide/Images/responsive_design_bp_addnew.png)
+1. To add a new breakpoint, click Add New. A new row appears. <br>![Responsive Design Add New Breakpoint](https://github.com/premgvg/docs/blob/master/konylibrary/visualizer/viz_user_guide/Images/responsive_design_bp_addnew.png)
 
 1. Enter the breakpoint details. You will see that the new breakpoint is added.  <br>![Responsive Design Add New Breakpoint](https://github.com/premgvg/docs/blob/master/konylibrary/visualizer/viz_user_guide/Images/responsive_design_bp_addnew2.png)<br>The breakpoint is added and it reflects in the Properties pane and the Canvas. 
 ## Create a form with Breakpoint Forking Off
@@ -94,8 +89,8 @@ To create a form with Responsive Web with Breakpoint Forking Off, do the followi
 To create a form with Responsive Web with Breakpoint Forking On, do the following:
 1. In your Visualizer Project, on the form that you want to use Responsive Web design, in Visualizer Canvas, select Responsive Web. <br> ![Responsive Design ](https://github.com/premgvg/docs/blob/master/konylibrary/visualizer/viz_user_guide/Images/reswebselect.png)<br>The Responsive web layout appears on Visualizer Canvas. **Tip**: You may want to set the view of Canvas to 75%. Setting the canvas to 75% view makes it easier to navigate through three different breakpoints. 
 1. Drag and drop a FlexContainer to the form.Ensure that this FlexContainer is spread across all three default breakpoints.<br>Tip: For better visibility on how the canvas changes the FlexContainer in different breakpoints, you may want to change the background color of the FlexContainer.
-1. Add a few TextBox widgets to the FlexContainer. <br>Tip: Add three TextBox widgets spread across the entire canvas.
-1. Add a few buttons below the FlexContainer in the form. <br>Tip: Ensure that three buttons are spread across the entire canvas.
+1. Add a few TextBox widgets to the FlexContainer. <br>**Tip**: Add three TextBox widgets spread across the entire canvas.
+1. Add a few buttons below the FlexContainer in the form. <br>**Tip**: Ensure that three buttons are spread across the entire canvas.
 1. On Visualizer Canvas, toggle the Breakpoint Forking button. <br>![Responsive Design ](https://github.com/premgvg/docs/blob/master/konylibrary/visualizer/viz_user_guide/Images/breakpointforkingon.png)
 1. At this point, your UI elements are already organized for the largest breakpoint. <br>![Responsive Design ](https://github.com/premgvg/docs/blob/master/konylibrary/visualizer/viz_user_guide/Images/bpforkinglarge.png)
 
