@@ -2,19 +2,15 @@ The GeoLocation API defines a high-level interface to location information, such
 
 The API is designed to enable both one-shot position [getCurrentPosition](hhttps://github.com/premgvg/docs/wiki/kony.location.getCurrentPosition) requests and repeated position [watchPosition](https://github.com/premgvg/docs/wiki/kony.location.watchPosition) updates, as well as the ability to explicitly query the cached positions. Location information is represented by latitude and longitude coordinates.
 
-The GeoLocation APIs are modeled after W3C GeoLocation specification. 
-
-[Overview](https://github.com/premgvg/docs/wiki/Responsive-Design#overview) <br>  https://youtu.be/IrQ3XbR7buM 
+The GeoLocation APIs are modeled after W3C GeoLocation specification. You can watch a video of the Geolocation [here](https://youtu.be/IrQ3XbR7buM). 
 
 The Geolocation API uses the kony.location namespace to define various functions.
 
 You can get the current position of the device using the [getCurrentPosition](https://github.com/premgvg/docs/wiki/kony.location.getCurrentPosition) function, continue to watch the position of the device using the [watchPosition](https://github.com/premgvg/docs/wiki/kony.location.watchPosition) function, and stop tracking the device movement by using the [clearWatch](https://github.com/premgvg/docs/wiki/kony.location.ClearWatch)function.
 
-Note: The phone.mylocation function is deprecated and should not be used in new software. However, there is still [documentation](https://docs.kony.com/konylibrary/visualizer/New%20folder/viz_api_dev_guide/content/kony.location_deprecated.htm#phone.my) for it.
+**Note**: The phone.mylocation function is deprecated and should not be used in new software. However, there is still [documentation](https://docs.kony.com/konylibrary/visualizer/New%20folder/viz_api_dev_guide/content/kony.location_deprecated.htm#phone.my) for it.
 
-To view the functionality of the Geolocation API in action, download the sample Location application from the link below. Once the application is downloaded, build and preview the application using the Kony Quantum App.
-
-
+To view the functionality of the Geolocation API in action, download the sample Location application from the link [here](https://docs.kony.com/konylibrary/visualizer/zip/sampleapps/LocationApp.zip). Once the application is downloaded, build and preview the application using the Kony Quantum App.
 
 The Geolocation API uses the `kony.location` namespace and the following API elements.
 
