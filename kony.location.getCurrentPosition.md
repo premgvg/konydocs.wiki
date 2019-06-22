@@ -1,5 +1,3 @@
-# kony.location.getCurrentPosition
-
 Using the getCurrentPostion function, you can get the current location of the device.
 
 ## Syntax
