@@ -1,6 +1,6 @@
 The GeoLocation API defines a high-level interface to location information, such as latitude and longitude associated with the mobile device. The API uses the common sources of location information such as the Global Positioning System (GPS) to infer details such as IP address, RFID, WiFi and Bluetooth MAC addresses, and GSM/CDMA cell IDs. This API does not always return the device's actual location.
 
-The API is designed to enable both one-shot position [getCurrentPosition](https://docs.kony.com/konylibrary/visualizer/New%20folder/viz_api_dev_guide/content/kony.location_functions.htm#getCurrentPosition) requests and repeated position [watchPosition](https://docs.kony.com/konylibrary/visualizer/New%20folder/viz_api_dev_guide/content/kony.location_functions.htm#watchPosition) updates, as well as the ability to explicitly query the cached positions. Location information is represented by latitude and longitude coordinates.
+The API is designed to enable both one-shot position `[getCurrentPosition](https://docs.kony.com/konylibrary/visualizer/New%20folder/viz_api_dev_guide/content/kony.location_functions.htm#getCurrentPosition)` requests and repeated position [watchPosition](https://docs.kony.com/konylibrary/visualizer/New%20folder/viz_api_dev_guide/content/kony.location_functions.htm#watchPosition) updates, as well as the ability to explicitly query the cached positions. Location information is represented by latitude and longitude coordinates.
 
 The GeoLocation APIs are modeled after W3C GeoLocation specification. 
 
