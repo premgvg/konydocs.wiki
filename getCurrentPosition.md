@@ -7,7 +7,8 @@ Using the getCurrentPostion function, you can get the current location of the de
 ```kony.location.getCurrentPosition(
     successcallback, 
     errorcallback, 
-    positionoptions)```
+    positionoptions)
+```
 
 ## Parameters
 
