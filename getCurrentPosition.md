@@ -17,6 +17,18 @@ The successcallback function specifies the callback function that must be execut
 
 coords [Object] - Coordinates that has the following key-value pairs:
 
+| Tables        | Are           |
+| ------------- |:-------------:| 
+| col 3 is      | right-aligned | 
+| col 2 is      | centered      | 
+| zebra stripes | are neat      |  
+| col 3 is      | right-aligned | 
+| col 2 is      | centered      | 
+| zebra stripes | are neat      |  
+| col 3 is      | right-aligned | 
+| col 2 is      | centered      | 
+| zebra stripes | are neat      |  
+
 | key |	Description |
 | latitude [Number]	|Latitude in decimal degrees. |
 | longitude [Number]|	Longitude in decimal degrees.|
