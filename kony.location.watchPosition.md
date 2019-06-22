@@ -86,7 +86,7 @@ var positionoptions = {
 };
 watchID = kony.location.watchPosition(successcallback1, errorcallback1, positionoptions);
 ```
-MVC###  Example
+### MVC Example
 
 ```javascript
 watchID: null,
