@@ -1,5 +1,3 @@
-# kony.location.ClearWatch
-
 When invoked, the clearWatch first checks the value of the given watchID argument. If this value does not correspond to any previously started watch process, then the method returns immediately without performing any further action. Otherwise, the watch process identified by the watchID argument is stopped immediately and no further callbacks are invoked.
 
 ## Syntax
