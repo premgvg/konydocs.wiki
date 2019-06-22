@@ -19,19 +19,14 @@ coords [Object] - Coordinates that has the following key-value pairs:
 
 | Key                 | Description           |
 | -------------       |:-------------| 
-| lattitude           | Latitude in decimal degrees | 
-| longitude           | Longitude in decimal degrees      | 
-| altitude            | Height of the location in meters above the ellipsoid     |  
-| accuracy            | Accuracy level of the latitude and longitude coordinates in meters | 
-| altitudeaccuracy    | Accuracy level of the altitude coordinate in meters      | 
-| heading             | Direction of travel, specified in degrees counting clockwise relative to the true north      |  
-|speeding             | Current ground speed of the device, specified in meters per second | 
-| timestamp           | Represents the time when the Position object was acquired      | 
-
-
-
-
- 
+| lattitude (number)           | Latitude in decimal degrees | 
+| longitude (number)          | Longitude in decimal degrees      | 
+| altitude (number)           | Height of the location in meters above the ellipsoid     |  
+| accuracy (number)            | Accuracy level of the latitude and longitude coordinates in meters | 
+| altitudeaccuracy (number)   | Accuracy level of the altitude coordinate in meters      | 
+| heading (number)            | Direction of travel, specified in degrees counting clockwise relative to the true north      |  
+|speeding  (number)           | Current ground speed of the device, specified in meters per second | 
+| timestamp (number)          | Represents the time when the Position object was acquired      | 
 
 ### errorcallback [Function] - Optional
 
@@ -42,27 +37,22 @@ errorcallback(positionerror)- positionerror is an object that has the following 
 | Key                 | Description  |
 | -------------       |:-------------| 
 | code | error code   | 
-| message (string)    | error message| 
+| message (string)    | error message <br> The following are the pre-defined messages <br> PERMISSION_DENIED <br>POSITION_UNAVAILABLE <br>TIMEOUT |
  
-
-|key	Description
-code [Number]	error code.
-message [String]	
-error message. The following are the pre-defined messages:
-
-PERMISSION_DENIED
-POSITION_UNAVAILABLE
-TIMEOUT
 
 ### positionoptions [Object] - Optional
 
 Using the positionoptions parameter, the user can customize the retrieval of the geolocation. It is an object that has the following key-value pairs:
 
-key	Description
-enableHighAccuracy [Boolean]	Provides a hint to the implementation in order to receive the best possible result.
-timeout [Number]	Denotes the maximum length of time in milliseconds that is allowed to pass from the call.
-maximumAge [Number]	Indicates the application to accept a cached position whose age is no greater than the specified time in milliseconds.
-useBestProvider	Set to true to improve the reliability of calls to this function on Android devices. Omitting this option on Android could cause calls to this function to have intermittent timeouts. 
+
+| Key                 | Description  |
+| -------------       |:-------------| 
+| enableHighAccuracy (Boolean) | Provides a hint to the implementation in order to receive the best possible result.   | 
+| timeout (Number)    | Denotes the maximum length of time in milliseconds that is allowed to pass from the call.| 
+| maximumAge (Number)    | Indicates the application to accept a cached position whose age is no greater than the specified time in milliseconds.| 
+| useBestProvider	|Set to true to improve the reliability of calls to this function on Android devices. Omitting this option on Android could cause calls to this function to have intermittent timeouts.   | 
+
+
 ### Example
 
 ```/******************************************************************
