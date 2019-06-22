@@ -55,7 +55,12 @@ Using the positionoptions parameter, the user can customize the retrieval of the
 
 ### Example
 
-```
+```javascript
+/******************************************************************
+ *	Name    : getCurrentPosition function
+ *	Author  : Kony
+ *	Purpose : This function helps to get the current location
+ *******************************************************************/
 function getPosition() {
     var positionoptions = {
         timeout: 15000
@@ -63,7 +68,7 @@ function getPosition() {
     kony.location.getCurrentPosition(successcallback, errorcallback, positionoptions);
 }
 
-
+// Callback that is executed on success of getCurrentPosition function.
 function successcallback(position) {
     var geoPosition = "Latitude: " + position.coords.latitude;
     geoPosition = geoPosition + " Longitude: " + position.coords.longitude;
@@ -76,6 +81,7 @@ function successcallback(position) {
     alert(geoPosition);
 }
 
+// Callback that is executed on error of getCurrentPosition function.
 function errorcallback(positionerror) {
     var errorMesg = "Error code: " + positionerror.code;
     errorMesg = errorMesg + " message: " + positionerror.message;
@@ -84,7 +90,8 @@ function errorcallback(positionerror) {
 ```
 ### MVC Example
 
-```currentPositionSuccessCallback: function(position) {
+```javascript
+currentPositionSuccessCallback: function(position) {
     /* 
   //  position object will have the below properties .
          latitude = position.coords.latitude 
@@ -117,7 +124,8 @@ getCurrentPositionOfDevice: function() {
 
 ### Free form Example
 
-```function currentPositionSuccessCallback(position) {
+```javascript
+function currentPositionSuccessCallback(position) {
   /* 
 	// position object will have the below properties .
    	latitute = position.coords.latitude
