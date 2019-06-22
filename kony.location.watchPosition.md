@@ -1,6 +1,6 @@
 Using the watchPosition function, you can set callbacks that report the watch's position.
 
-Sy## ntax
+## Syntax
 
 `kony.location.watchPosition(
     successcallback,
