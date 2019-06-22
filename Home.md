@@ -3,3 +3,5 @@
 Welcome to the docs library. This is a POC project for the docs library. 
 
 [Responsive Web](https://github.com/premgvg/docs/wiki/Responsive-Design)
+
+[GeoLocation API](https://github.com/premgvg/docs/wiki/Responsive-Design)
