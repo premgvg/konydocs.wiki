@@ -1,5 +1,13 @@
 The GeoLocation API defines a high-level interface to location information, such as latitude and longitude associated with the mobile device. The API uses the common sources of location information such as the Global Positioning System (GPS) to infer details such as IP address, RFID, WiFi and Bluetooth MAC addresses, and GSM/CDMA cell IDs. This API does not always return the device's actual location.
 
+The Geolocation API uses the `kony.location` namespace and the following API elements.
+
+|Function	|Description|
+|---------------|:----------|
+|[kony.location.getCurrentPosition](https://github.com/premgvg/docs/wiki/kony.location.getCurrentPosition)	|Retrieves the current location of the device.|
+|[kony.location.watchPosition](https://github.com/premgvg/docs/wiki/kony.location.watchPosition)	|Sets callbacks that report the watch's position.|
+|[kony.location.clearWatch](https://github.com/premgvg/docs/wiki/kony.location.ClearWatch)	|Verifies the value of the given watchID argument. If the value corresponds to a previously started watch process, the process is stopped immediately.|
+
 The API is designed to enable both one-shot position [getCurrentPosition](hhttps://github.com/premgvg/docs/wiki/kony.location.getCurrentPosition) requests and repeated position [watchPosition](https://github.com/premgvg/docs/wiki/kony.location.watchPosition) updates, as well as the ability to explicitly query the cached positions. Location information is represented by latitude and longitude coordinates.
 
 The GeoLocation APIs are modeled after W3C GeoLocation specification. You can watch a video of the Geolocation [here](https://youtu.be/IrQ3XbR7buM). 
@@ -12,13 +20,7 @@ You can get the current position of the device using the [getCurrentPosition](ht
 
 To view the functionality of the Geolocation API in action, download the sample Location application from the link [here](https://docs.kony.com/konylibrary/visualizer/zip/sampleapps/LocationApp.zip). Once the application is downloaded, build and preview the application using the Kony Quantum App.
 
-The Geolocation API uses the `kony.location` namespace and the following API elements.
 
-|Function	|Description|
-|---------------|:----------|
-|[kony.location.getCurrentPosition](https://github.com/premgvg/docs/wiki/kony.location.getCurrentPosition)	|Retrieves the current location of the device.|
-|[kony.location.watchPosition](https://github.com/premgvg/docs/wiki/kony.location.watchPosition)	|Sets callbacks that report the watch's position.|
-|[kony.location.clearWatch](https://github.com/premgvg/docs/wiki/kony.location.ClearWatch)	|Verifies the value of the given watchID argument. If the value corresponds to a previously started watch process, the process is stopped immediately.|
  
 
  
