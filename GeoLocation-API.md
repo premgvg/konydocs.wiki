@@ -6,7 +6,7 @@ The GeoLocation APIs are modeled after W3C GeoLocation specification. You can wa
 
 The Geolocation API uses the kony.location namespace to define various functions.
 
-You can get the current position of the device using the [getCurrentPosition](https://github.com/premgvg/docs/wiki/kony.location.getCurrentPosition) function, continue to watch the position of the device using the [watchPosition](https://github.com/premgvg/docs/wiki/kony.location.watchPosition) function, and stop tracking the device movement by using the [clearWatch](https://github.com/premgvg/docs/wiki/kony.location.ClearWatch)function.
+You can get the current position of the device using the [getCurrentPosition](https://github.com/premgvg/docs/wiki/kony.location.getCurrentPosition) function, continue to watch the position of the device using the [watchPosition](https://github.com/premgvg/docs/wiki/kony.location.watchPosition) function, and stop tracking the device movement by using the [clearWatch](https://github.com/premgvg/docs/wiki/kony.location.ClearWatch) function.
 
 **Note**: The phone.mylocation function is deprecated and should not be used in new software. However, there is still [documentation](https://docs.kony.com/konylibrary/visualizer/New%20folder/viz_api_dev_guide/content/kony.location_deprecated.htm#phone.my) for it.
 
