@@ -8,7 +8,7 @@ The Geolocation API uses the `kony.location` namespace and the following API ele
 |[kony.location.watchPosition](https://github.com/premgvg/docs/wiki/kony.location.watchPosition)	|Sets callbacks that report the watch's position.|
 |[kony.location.clearWatch](https://github.com/premgvg/docs/wiki/kony.location.ClearWatch)	|Verifies the value of the given watchID argument. If the value corresponds to a previously started watch process, the process is stopped immediately.|
 
-The API is designed to enable both one-shot position [getCurrentPosition](hhttps://github.com/premgvg/docs/wiki/kony.location.getCurrentPosition) requests and repeated position [watchPosition](https://github.com/premgvg/docs/wiki/kony.location.watchPosition) updates, as well as the ability to explicitly query the cached positions. Location information is represented by latitude and longitude coordinates.
+The API is designed to enable both one-shot position `getCurrentPosition` requests and repeated position ` updates, as well as the ability to explicitly query the cached positions. Location information is represented by latitude and longitude coordinates.
 
 The GeoLocation APIs are modeled after W3C GeoLocation specification. You can watch a video of the Geolocation [here](https://youtu.be/IrQ3XbR7buM). 
 
