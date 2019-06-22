@@ -29,6 +29,18 @@ coords [Object] - Coordinates that has the following key-value pairs:
 | col 2 is      | centered      | 
 | zebra stripes | are neat      |  
 
+
+| key |	Description |
+| latitude Number	|Latitude in decimal degrees. |
+| longitude Number|	Longitude in decimal degrees.|
+| altitude Number	|Height of the location in meters above the ellipsoid.|
+| accuracy Number	|Accuracy level of the latitude and longitude coordinates in meters.|
+| altitudeaccuracy Number|	Accuracy level of the altitude coordinate in meters.|
+| heading Number	|Direction of travel, specified in degrees counting clockwise relative to the true north.|
+| speeding Number	|Current ground speed of the device, specified in meters per second.|
+| timestamp Number|	Represents the time when the Position object was acquired.|
+
+
 | key |	Description |
 | latitude [Number]	|Latitude in decimal degrees. |
 | longitude [Number]|	Longitude in decimal degrees.|
