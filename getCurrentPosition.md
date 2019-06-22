@@ -55,7 +55,8 @@ Using the positionoptions parameter, the user can customize the retrieval of the
 
 ### Example
 
-```/******************************************************************
+```
+/******************************************************************
  *	Name    : getCurrentPosition function
  *	Author  : Kony
  *	Purpose : This function helps to get the current location
