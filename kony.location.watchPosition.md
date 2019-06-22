@@ -177,10 +177,10 @@ If the end-user taps the Allow option, the attempt is successful, the succesCall
 
 If the end-user taps the Deny option, the errorcallback in invoked with the PERMISSON_DENIED error code and error message.
 
-Note: The runtime permissions are applicable only in the iOS and Android platforms.
+**Note**: The runtime permissions are applicable only in the iOS and Android platforms.
 
 The watch operation continues to monitor the position of the device and invokes the appropriate callback every time this position changes. The watch operation continues until the clearwatch method is called with the corresponding identifier.
 
-Platform Availability
+### Platform Availability
 
 Available on all platforms except Desktop Web, Windows 7 Kiosk, IE8 and prior to IE8 releases.
