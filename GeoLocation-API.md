@@ -16,9 +16,9 @@ The Geolocation API uses the `kony.location` namespace and the following API ele
 
 |Function	|Description|
 |---------------|:----------|
-|kony.location.getCurrentPosition	|Retrieves the current location of the device.|
-|kony.location.watchPosition	|Sets callbacks that report the watch's position.|
-|kony.location.clearWatch	|Verifies the value of the given watchID argument. If the value corresponds to a previously started watch process, the process is stopped immediately.|
+|[kony.location.getCurrentPosition](https://github.com/premgvg/docs/wiki/kony.location.getCurrentPosition)	|Retrieves the current location of the device.|
+|[kony.location.watchPosition](https://github.com/premgvg/docs/wiki/kony.location.watchPosition)	|Sets callbacks that report the watch's position.|
+|[kony.location.clearWatch](https://github.com/premgvg/docs/wiki/kony.location.ClearWatch)	|Verifies the value of the given watchID argument. If the value corresponds to a previously started watch process, the process is stopped immediately.|
  
 
  
