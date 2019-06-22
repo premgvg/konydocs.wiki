@@ -63,7 +63,7 @@ function getPosition() {
     kony.location.getCurrentPosition(successcallback, errorcallback, positionoptions);
 }
 
-// Callback that is executed on success of getCurrentPosition function.
+
 function successcallback(position) {
     var geoPosition = "Latitude: " + position.coords.latitude;
     geoPosition = geoPosition + " Longitude: " + position.coords.longitude;
@@ -76,7 +76,6 @@ function successcallback(position) {
     alert(geoPosition);
 }
 
-// Callback that is executed on error of getCurrentPosition function.
 function errorcallback(positionerror) {
     var errorMesg = "Error code: " + positionerror.code;
     errorMesg = errorMesg + " message: " + positionerror.message;
