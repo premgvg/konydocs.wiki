@@ -12,7 +12,41 @@ The API is designed to enable both one-shot position [getCurrentPosition](hhttps
 
 The GeoLocation APIs are modeled after W3C GeoLocation specification. You can watch a video of the Geolocation [here](https://youtu.be/IrQ3XbR7buM). 
 
-The Geolocation API uses the kony.location namespace to define various functions.
+### Example
+
+```javascript
+/******************************************************************
+ *	Name    : getCurrentPosition function
+ *	Author  : Kony
+ *	Purpose : This function helps to get the current location
+ *******************************************************************/
+function getPosition() {
+    var positionoptions = {
+        timeout: 15000
+    }; // 15 secs 
+    kony.location.getCurrentPosition(successcallback, errorcallback, positionoptions);
+}
+
+// Callback that is executed on success of getCurrentPosition function.
+function successcallback(position) {
+    var geoPosition = "Latitude: " + position.coords.latitude;
+    geoPosition = geoPosition + " Longitude: " + position.coords.longitude;
+    geoPosition = geoPosition + " Altitude: " + position.coords.altitude;
+    geoPosition = geoPosition + " Accuracy: " + position.coords.accuracy;
+    geoPosition = geoPosition + " Altitude Accuracy: " + position.coords.altitudeAccuracy;
+    geoPosition = geoPosition + " Heading: " + position.coords.heading;
+    geoPosition = geoPosition + " Speeding: " + position.coords.speeding;
+    geoPosition = geoPosition + " Timestamp: " + position.timestamp;
+    alert(geoPosition);
+}
+
+// Callback that is executed on error of getCurrentPosition function.
+function errorcallback(positionerror) {
+    var errorMesg = "Error code: " + positionerror.code;
+    errorMesg = errorMesg + " message: " + positionerror.message;
+    alert(errorMesg);
+}
+```
 
 You can get the current position of the device using the [getCurrentPosition](https://github.com/premgvg/docs/wiki/kony.location.getCurrentPosition) function, continue to watch the position of the device using the [watchPosition](https://github.com/premgvg/docs/wiki/kony.location.watchPosition) function, and stop tracking the device movement by using the [clearWatch](https://github.com/premgvg/docs/wiki/kony.location.ClearWatch) function.
 
