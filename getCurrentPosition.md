@@ -85,7 +85,8 @@ function errorcallback(positionerror) {
     var errorMesg = "Error code: " + positionerror.code;
     errorMesg = errorMesg + " message: " + positionerror.message;
     alert(errorMesg);
-}```
+}
+```
 ### MVC Example
 
 ```currentPositionSuccessCallback: function(position) {
@@ -116,7 +117,8 @@ getCurrentPositionOfDevice: function() {
     kony.location.getCurrentPosition(this.currentPositionSuccessCallback, this.currentPositionFailureCallback, options);
 }
 
-/* Please see example of getCurrentPosition() in "frmTrackingUserLocation" Form of sample app*/```
+/* Please see example of getCurrentPosition() in "frmTrackingUserLocation" Form of sample app*/
+```
 
 ### Free form Example
 
@@ -148,7 +150,8 @@ function getCurrentPositionOfDevice () {
   options.enableHighAccuracy = true; 
   options.timeout = 10000; // timeout in milli seconds    
   kony.location.getCurrentPosition(currentPositionSuccessCallback, currentPositionFailureCallback, options);
-}```
+}
+```
 
 ### Return Values
 
@@ -174,7 +177,7 @@ If the end-user taps the Allow option, the attempt is successful, the successCal
 
 If the end-user taps the Deny option, the errorcallback is invoked with the PERMISSON_DENIED error code and error message.
 
-Note: Runtime permissions are applicable only on iOS and Android platforms
+**Note**: Runtime permissions are applicable only on iOS and Android platforms
 
 ### Platform Availability
 
