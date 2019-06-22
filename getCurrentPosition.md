@@ -30,6 +30,18 @@ coords [Object] - Coordinates that has the following key-value pairs:
 | zebra stripes | are neat      |  
 
 
+| Key                 | Description           |
+| -------------       |:-------------:| 
+| lattitude           | Latitude in decimal degrees | 
+| longitude           | Longitude in decimal degrees      | 
+| altitude            | Height of the location in meters above the ellipsoid     |  
+| accuracy            | Accuracy level of the latitude and longitude coordinates in meters | 
+| altitudeaccuracy    | Accuracy level of the altitude coordinate in meters      | 
+| heading             | Direction of travel, specified in degrees counting clockwise relative to the true north      |  
+|speeding             | Current ground speed of the device, specified in meters per second | 
+| timestamp           | Represents the time when the Position object was acquired      | 
+| zebra stripes       | are neat      |  
+
 | key |	Description |
 | latitude Number	|Latitude in decimal degrees. |
 | longitude Number|	Longitude in decimal degrees.|
